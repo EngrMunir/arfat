@@ -1,0 +1,11 @@
+<svg width="640" height="360" viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="360" fill="#111827" />
+  <rect x="40" y="40" width="560" height="280" rx="24" fill="#1f2937" stroke="#60a5fa" stroke-width="4" />
+  <text x="60" y="110" font-family="Inter, sans-serif" font-size="32" fill="#ffffff">{{name}}</text>
+  <text x="60" y="150" font-family="Inter, sans-serif" font-size="18" fill="#93c5fd">{{title}}</text>
+  <foreignObject x="60" y="180" width="520" height="120">
+    <div xmlns="http://www.w3.org/1999/xhtml" style="font-family: Inter, sans-serif; font-size: 16px; color: #e2e8f0;">
+      {{description}}
+    </div>
+  </foreignObject>
+</svg>

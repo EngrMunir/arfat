@@ -1,0 +1,7 @@
+<svg width="640" height="360" viewBox="0 0 640 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="360" fill="#eef2ff" />
+  <circle cx="120" cy="120" r="80" fill="#6366f1" />
+  <text x="260" y="120" dominant-baseline="middle" font-family="Inter, sans-serif" font-size="28" fill="#1f2937">{{name}}</text>
+  <text x="260" y="160" dominant-baseline="middle" font-family="Inter, sans-serif" font-size="18" fill="#334155">{{title}}</text>
+  <text x="50" y="250" font-family="Inter, sans-serif" font-size="16" fill="#475569">{{description}}</text>
+</svg>
